@@ -4,9 +4,10 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Œufs | Root To Fruit</title>
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=DM+Sans:wght@400..700&amp;display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=DM+Sans:wght@400..700&amp;family=Poppins:wght@700&amp;display=swap">
 <style>
 body{margin:0;--bg:#fbfaf6;--text:#1c1c1a;--green:#3f7d4e;--tint:#eaf2e5;--line:#d6d5cc;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;font-size:18px;line-height:1.6}
 h1,h2,h3{font-family:"Bricolage Grotesque",Impact,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1;text-wrap:balance;margin:0}
@@ -31,13 +32,16 @@ a{color:inherit}
 }
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
 </style>
+<link rel="stylesheet" href="/assets/site.css">
+<script src="/assets/site.js" defer></script>
 </head>
 <body>
 <div>
 
-<header class="wrap" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding-top:28px;padding-bottom:28px;box-sizing:border-box">
-  <a href="/" style="font-family:'Bricolage Grotesque',Impact,sans-serif;font-weight:800;font-size:28px;text-decoration:none;letter-spacing:-.03em">Root To Fruit</a>
-  <nav style="display:flex;gap:26px;flex-wrap:wrap;font-weight:600;align-items:center">
+<header class="wrap site-header" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding-top:28px;padding-bottom:28px;box-sizing:border-box">
+  <a href="/" class="logo" aria-label="Root To Fruit, accueil"><svg xmlns="http://www.w3.org/2000/svg" viewBox="34 50 716 110" aria-hidden="true" focusable="false"><defs><linearGradient id="feuilleH" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3f7d4e"/><stop offset="1" stop-color="#7fb86b"/></linearGradient><linearGradient id="terreH" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a06d43"/><stop offset="1" stop-color="#6e4628"/></linearGradient></defs><text x="40" y="152" font-family="Poppins, Lato, Arial, sans-serif" font-size="120" font-weight="700" letter-spacing="-2" fill="#2e5a2f">Root</text><path d="M330 152 C 338 148, 352 146, 363 146 C 376 146, 390 148, 396 152 Z" fill="url(#terreH)"/><path d="M358 147 C 358 124, 359 108, 362 92 L 364 92 C 367 108, 368 124, 368 147 Z" fill="#3f7d4e"/><path d="M361 96 C 336 104, 316 88, 318 66 C 340 58, 360 76, 361 96 Z" fill="url(#feuilleH)"/><path d="M361 96 Q 340 80 320 68" fill="none" stroke="#eaf2e5" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/><path d="M365 92 C 388 96, 410 82, 406 60 C 384 58, 367 74, 365 92 Z" fill="url(#feuilleH)"/><path d="M365 92 Q 388 78 406 60" fill="none" stroke="#eaf2e5" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/><text x="389" y="152" font-family="Poppins, Lato, Arial, sans-serif" font-size="120" font-weight="700" letter-spacing="-2" word-spacing="-14" fill="#2e5a2f">o Fruit</text></svg></a>
+  <button class="menu-btn" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Ouvrir le menu"><span></span></button>
+  <nav id="site-nav" aria-label="Navigation principale" style="display:flex;gap:26px;flex-wrap:wrap;font-weight:600;align-items:center">
     <a href="/produits">Produits</a>
     <a href="/volailles">Volailles</a>
     <a href="/oeufs" aria-current="page" style="color:var(--green)">Œufs</a>
@@ -46,8 +50,8 @@ a{color:inherit}
   </nav>
 </header>
 
-<section class="wrap" style="padding-top:40px;padding-bottom:90px;box-sizing:border-box">
-  <div class="hero-grid" style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px;align-items:center">
+<section class="wrap hero" style="padding-top:40px;padding-bottom:90px;box-sizing:border-box">
+  <div class="hero-grid stack" style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px;align-items:center">
     <div style="display:flex;flex-direction:column;gap:28px">
       <span class="kicker">Nos œufs</span>
       <h1 style="font-size:104px">Des œufs fermiers, nourris par la terre.</h1>
@@ -106,8 +110,8 @@ a{color:inherit}
   </div>
 </section>
 
-<footer class="wrap" style="padding-top:32px;padding-bottom:40px;border-top:1px solid var(--line);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
-  <span style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800">Root To Fruit</span>
+<footer class="wrap site-footer" style="padding-top:32px;padding-bottom:40px;border-top:1px solid var(--line);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+  <a href="/" class="logo logo-sm" aria-label="Root To Fruit"><svg xmlns="http://www.w3.org/2000/svg" viewBox="34 50 716 110" aria-hidden="true" focusable="false"><defs><linearGradient id="feuilleF" x1="0" y1="1" x2="1" y2="0"><stop offset="0" stop-color="#3f7d4e"/><stop offset="1" stop-color="#7fb86b"/></linearGradient><linearGradient id="terreF" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#a06d43"/><stop offset="1" stop-color="#6e4628"/></linearGradient></defs><text x="40" y="152" font-family="Poppins, Lato, Arial, sans-serif" font-size="120" font-weight="700" letter-spacing="-2" fill="#2e5a2f">Root</text><path d="M330 152 C 338 148, 352 146, 363 146 C 376 146, 390 148, 396 152 Z" fill="url(#terreF)"/><path d="M358 147 C 358 124, 359 108, 362 92 L 364 92 C 367 108, 368 124, 368 147 Z" fill="#3f7d4e"/><path d="M361 96 C 336 104, 316 88, 318 66 C 340 58, 360 76, 361 96 Z" fill="url(#feuilleF)"/><path d="M361 96 Q 340 80 320 68" fill="none" stroke="#eaf2e5" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/><path d="M365 92 C 388 96, 410 82, 406 60 C 384 58, 367 74, 365 92 Z" fill="url(#feuilleF)"/><path d="M365 92 Q 388 78 406 60" fill="none" stroke="#eaf2e5" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/><text x="389" y="152" font-family="Poppins, Lato, Arial, sans-serif" font-size="120" font-weight="700" letter-spacing="-2" word-spacing="-14" fill="#2e5a2f">o Fruit</text></svg></a>
   <span>© 2026 Root To Fruit. Tous droits réservés.</span>
 </footer>
 

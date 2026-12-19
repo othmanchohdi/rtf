@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 220" role="img" aria-labelledby="t" xmlns:c2pa="http://c2pa.org/manifest">
+  <title id="t">Root To Fruit</title>
+  <defs>
+    <linearGradient id="feuille" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#3f7d4e"/>
+      <stop offset="1" stop-color="#7fb86b"/>
+    </linearGradient>
+    <linearGradient id="terre" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#a06d43"/>
+      <stop offset="1" stop-color="#6e4628"/>
+    </linearGradient>
+  </defs>
+  <text x="40" y="152" font-family="Poppins, Lato, Arial, sans-serif" font-size="120" font-weight="700" letter-spacing="-2" fill="#2e5a2f">Root</text>
+  <!-- Terre, plus plate -->
+  <path d="M330 152 C 338 148, 352 146, 363 146 C 376 146, 390 148, 396 152 Z" fill="url(#terre)"/>
+  <!-- Tige -->
+  <path d="M358 147 C 358 124, 359 108, 362 92 L 364 92 C 367 108, 368 124, 368 147 Z" fill="#3f7d4e"/>
+  <!-- Cotylédon gauche -->
+  <path d="M361 96 C 336 104, 316 88, 318 66 C 340 58, 360 76, 361 96 Z" fill="url(#feuille)"/>
+  <path d="M361 96 Q 340 80 320 68" fill="none" stroke="#eaf2e5" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+  <!-- Cotylédon droit -->
+  <path d="M365 92 C 388 96, 410 82, 406 60 C 384 58, 367 74, 365 92 Z" fill="url(#feuille)"/>
+  <path d="M365 92 Q 388 78 406 60" fill="none" stroke="#eaf2e5" stroke-width="1.6" stroke-linecap="round" opacity="0.7"/>
+  <text x="389" y="152" font-family="Poppins, Lato, Arial, sans-serif" font-size="120" font-weight="700" letter-spacing="-2" word-spacing="-14" fill="#2e5a2f">o Fruit</text>
+</svg>
