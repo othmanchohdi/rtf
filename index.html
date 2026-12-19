@@ -1,0 +1,155 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Root To Fruit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=DM+Sans:wght@400..700&amp;display=swap">
+<style>
+body{margin:0;--bg:#fbfaf6;--text:#1c1c1a;--green:#3f7d4e;--tint:#eaf2e5;--line:#d6d5cc;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;font-size:18px;line-height:1.6}
+h1,h2,h3{font-family:"Bricolage Grotesque",Impact,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1;text-wrap:balance;margin:0}
+p{margin:0;max-width:52ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.kicker{font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:13px;color:var(--green)}
+.btn{display:inline-block;padding:16px 28px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn-fill{background:var(--green);color:#fff}
+.btn-line{border:2px solid var(--green);color:var(--green)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card{border-top:3px solid var(--green);padding:28px 0 0;display:flex;flex-direction:column;gap:14px}
+.card h3{font-size:34px}
+.card-box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:36px;display:flex;flex-direction:column;gap:16px}
+.row{display:grid;grid-template-columns:90px minmax(0,1fr) minmax(0,1fr);gap:32px;align-items:start;border-top:1px solid var(--line);padding:28px 0}
+.chip{display:inline-block;padding:10px 20px;border-radius:999px;background:var(--tint);color:var(--green);font-weight:700}
+.section{padding:110px 0;box-sizing:border-box}
+@media (max-width:860px){
+  .grid3,.two{grid-template-columns:1fr!important}
+  .row{grid-template-columns:1fr;gap:10px}
+  .wrap{padding:0 22px}
+  h1{font-size:64px!important}
+  h2{font-size:48px!important}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div>
+
+<header class="wrap" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding-top:28px;padding-bottom:28px;box-sizing:border-box">
+  <a href="#accueil" style="font-family:'Bricolage Grotesque',Impact,sans-serif;font-weight:800;font-size:28px;text-decoration:none;letter-spacing:-.03em">Root To Fruit</a>
+  <nav style="display:flex;gap:26px;flex-wrap:wrap;font-weight:600;align-items:center">
+    <a href="/produits">Produits</a>
+    <a href="/volailles">Volailles</a>
+    <a href="/oeufs">Œufs</a>
+    <a href="/ferme">La ferme</a>
+    <a href="#contact" class="btn btn-fill" style="padding:12px 22px">Nous contacter</a>
+  </nav>
+</header>
+
+<section id="accueil" class="wrap" style="display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:64px;align-items:center;padding-top:40px;padding-bottom:110px;box-sizing:border-box">
+  <div class="hero-grid" style="display:flex;flex-direction:column;gap:28px">
+    <span class="kicker">Ferme familiale</span>
+    <h1 style="font-size:120px">De la racine au fruit.</h1>
+    <p style="font-size:21px">Huile d'olive, dragon fruit, laitue, piments et volailles. Tout pousse ou grandit sur nos terres, au rythme des saisons.</p>
+    <div style="display:flex;gap:14px;flex-wrap:wrap">
+      <a class="btn btn-fill" href="#produits">Découvrir nos produits</a>
+      <a class="btn btn-line" href="#contact">Nous rendre visite</a>
+    </div>
+  </div>
+  <div data-picture-slot="" style="width:100%;aspect-ratio:4 / 5;border-radius:24px;background:var(--tint);display:flex;align-items:flex-end;padding:28px;box-sizing:border-box;color:var(--green);font-weight:700">Photo de la ferme</div>
+</section>
+
+<div style="background:var(--green);color:#fff;padding:20px 0;box-sizing:border-box">
+  <div class="wrap" style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-weight:700;font-size:16px">
+    <span>Huile d'olive</span><span>Dragon fruit</span><span>Laitue</span><span>Piments</span><span>Volailles</span><span>Œufs</span>
+  </div>
+</div>
+
+<section id="produits" class="section">
+  <div class="wrap">
+    <span class="kicker">Nos produits</span>
+    <h2 style="font-size:80px;margin:16px 0 56px">Ce que la ferme produit.</h2>
+    <div class="grid3">
+      <article class="card"><h3>Huile d'olive</h3><p>Issue de nos oliviers, plantés sur notre terre.</p></article>
+      <article class="card"><h3>Dragon fruit</h3><p>Le fruit du dragon, cultivé à la ferme.</p></article>
+      <article class="card"><h3>Laitue</h3><p>Cultivée en hiver et récoltée fraîche pour les grossistes et les particuliers.</p></article>
+      <article class="card"><h3>Piments</h3><p>Des piments cultivés sur nos parcelles.</p></article>
+      <article class="card"><h3>Volailles</h3><p>Coqs, poulets et poules élevés à la ferme.</p></article>
+      <article class="card"><h3>Œufs</h3><p>Œufs de consommation et œufs fécondés, pondus à la ferme.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="volailles" class="section" style="background:var(--tint)">
+  <div class="wrap">
+    <span class="kicker">Nos volailles</span>
+    <h2 style="font-size:80px;margin:16px 0 24px">Trois races, au grand air.</h2>
+    <p style="margin-bottom:40px">Les volailles dorment et pondent dans un bâtiment, puis sortent sur un parcours extérieur grillagé pendant la journée.</p>
+    <div>
+      <div class="row" style="border-top-color:var(--green)"><span class="kicker">01</span><h3 style="font-size:44px">Fayoumi</h3><p>Race rustique originaire d'Égypte, robuste et adaptée au climat chaud.</p></div>
+      <div class="row"><span class="kicker">02</span><h3 style="font-size:44px">Australorp</h3><p>Race australienne, réputée pour sa ponte régulière.</p></div>
+      <div class="row"><span class="kicker">03</span><h3 style="font-size:44px">Rhode Island Red</h3><p>Race rustique au plumage roux, appréciée pour sa solidité.</p></div>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin-top:32px">
+      <span class="kicker" style="margin-right:8px">Au choix</span>
+      <span class="chip">Coqs à manger</span>
+      <span class="chip">Poulets de 12 mois</span>
+      <span class="chip">Œufs fécondés</span>
+    </div>
+  </div>
+</section>
+
+<section id="oeufs" class="section">
+  <div class="wrap">
+    <span class="kicker">Nos œufs</span>
+    <h2 style="font-size:80px;margin:16px 0 56px">Pondus à la ferme.</h2>
+    <div class="two" style="display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px">
+      <article class="card-box"><span class="kicker">Consommation</span><h3 style="font-size:44px">Œufs de consommation</h3><p>Frais, pondus à la ferme et vendus au plateau.</p></article>
+      <article class="card-box"><span class="kicker">Couvaison</span><h3 style="font-size:44px">Œufs fécondés</h3><p>Pour la couvaison, pour les éleveurs et les passionnés.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="ferme" class="section" style="background:var(--tint)">
+  <div class="wrap two" style="display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:72px;align-items:center">
+    <div style="display:flex;flex-direction:column;gap:26px">
+      <span class="kicker">La ferme</span>
+      <h2 style="font-size:70px">Une ferme qui cultive et élève.</h2>
+      <p>Les cultures et l'élevage partagent le même terrain. Les oliviers, le dragon fruit, la laitue et les piments poussent sur nos parcelles, et les volailles vivent sur place.</p>
+      <ul style="margin:0;padding:0;list-style:none;font-family:'Bricolage Grotesque',sans-serif;font-weight:700;font-size:24px">
+        <li style="border-top:1px solid var(--line);padding:14px 0">Cultivé sur place</li>
+        <li style="border-top:1px solid var(--line);padding:14px 0">Élevé au grand air</li>
+        <li style="border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:14px 0">Une source d'eau naturelle sur la ferme</li>
+      </ul>
+    </div>
+    <div data-picture-slot="" style="width:100%;aspect-ratio:1 / 1;border-radius:24px;background:#fff;display:flex;align-items:flex-end;padding:28px;box-sizing:border-box;color:var(--green);font-weight:700">Photo des parcelles</div>
+  </div>
+</section>
+
+<section id="contact" class="section">
+  <div class="wrap two" style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px;align-items:start">
+    <div style="display:flex;flex-direction:column;gap:26px">
+      <span class="kicker">Contact</span>
+      <h2 style="font-size:80px">Venez découvrir la ferme.</h2>
+      <p>Pour une visite, un renseignement ou nos disponibilités, écrivez-nous ou appelez-nous.</p>
+    </div>
+    <div style="display:flex;flex-direction:column;gap:22px;font-size:19px">
+      <div style="border-top:1px solid var(--line);padding-top:16px"><span class="kicker">Adresse</span><br><span style="background:var(--tint);padding:2px 6px">[Adresse de la ferme]</span></div>
+      <div style="border-top:1px solid var(--line);padding-top:16px"><span class="kicker">Téléphone</span><br><span style="background:var(--tint);padding:2px 6px">[Numéro de téléphone]</span></div>
+      <div style="border-top:1px solid var(--line);padding-top:16px"><span class="kicker">Email</span><br><span style="background:var(--tint);padding:2px 6px">[Adresse email]</span></div>
+      <div style="border-top:1px solid var(--line);padding-top:16px"><span class="kicker">Réseaux</span><br><span style="background:var(--tint);padding:2px 6px">[Lien Instagram ou Facebook]</span></div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap" style="padding-top:32px;padding-bottom:40px;border-top:1px solid var(--line);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+  <span style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800">Root To Fruit</span>
+  <span>© 2026 Root To Fruit. Tous droits réservés.</span>
+</footer>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<title>Œufs | Root To Fruit</title>
+<script src="./_runtime/react.js"></script>
+<script src="./_runtime/react-dom.js"></script>
+<script src="./_runtime/support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=DM+Sans:wght@400..700&amp;display=swap">
+<style>
+body{margin:0;--bg:#fbfaf6;--text:#1c1c1a;--green:#3f7d4e;--tint:#eaf2e5;--line:#d6d5cc;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;font-size:18px;line-height:1.6}
+h1,h2,h3{font-family:"Bricolage Grotesque",Impact,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1;text-wrap:balance;margin:0}
+p{margin:0;max-width:52ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.kicker{font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:13px;color:var(--green)}
+.btn{display:inline-block;padding:16px 28px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn-fill{background:var(--green);color:#fff}
+.btn-line{border:2px solid var(--green);color:var(--green)}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.card-box{background:#fff;border:1px solid var(--line);border-radius:20px;padding:36px;display:flex;flex-direction:column;gap:14px}
+.pillar{background:var(--tint);border-radius:20px;padding:36px;display:flex;flex-direction:column;gap:14px}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+.section{padding:100px 0;box-sizing:border-box}
+@media (max-width:860px){
+  .grid3,.two{grid-template-columns:1fr!important}
+  .wrap{padding:0 22px}
+  h1{font-size:60px!important}
+  h2{font-size:44px!important}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</helmet>
+
+<div>
+
+<header class="wrap" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding-top:28px;padding-bottom:28px;box-sizing:border-box">
+  <a href="Main.dc.html" style="font-family:'Bricolage Grotesque',Impact,sans-serif;font-weight:800;font-size:28px;text-decoration:none;letter-spacing:-.03em">Root To Fruit</a>
+  <nav style="display:flex;gap:26px;flex-wrap:wrap;font-weight:600;align-items:center">
+    <a href="produits.dc.html">Produits</a>
+    <a href="volailles.dc.html">Volailles</a>
+    <a href="oeufs.dc.html" aria-current="page" style="color:var(--green)">Œufs</a>
+    <a href="ferme.dc.html">La ferme</a>
+    <a href="Main.dc.html#contact" class="btn btn-fill" style="padding:12px 22px">Nous contacter</a>
+  </nav>
+</header>
+
+<section class="wrap" style="padding-top:40px;padding-bottom:90px;box-sizing:border-box">
+  <div class="hero-grid" style="display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:64px;align-items:center">
+    <div style="display:flex;flex-direction:column;gap:28px">
+      <span class="kicker">Nos œufs</span>
+      <h1 style="font-size:104px">Des œufs fermiers, nourris par la terre.</h1>
+      <p style="font-size:21px">Nos poules vivent au grand air et se nourrissent principalement de ce que leur offre le sol de notre ferme de 5 acres.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap">
+        <a class="btn btn-fill" href="Main.dc.html#contact">Demander nos disponibilités</a>
+        <a class="btn btn-line" href="volailles.dc.html">Voir nos volailles</a>
+      </div>
+    </div>
+    <div data-picture-slot="" style="width:100%;aspect-ratio:4 / 5;border-radius:24px;background:var(--tint);display:flex;align-items:flex-end;padding:28px;box-sizing:border-box;color:var(--green);font-weight:700">Photo des poules au grand air</div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--green);color:#fff;padding:90px 0">
+  <div class="wrap">
+    <span class="kicker" style="color:#cfe6c3">Notre engagement</span>
+    <h2 style="font-size:72px;margin:16px 0 56px">Ce qui fait la différence.</h2>
+    <div class="grid3">
+      <article class="pillar" style="background:#fff;color:var(--text)"><span class="kicker">01</span><h3 style="font-size:36px">Alimentation naturelle</h3><p>Nos poules picorent et fourragent sur la terre de la ferme. Leur alimentation repose d'abord sur ce que le sol leur offre.</p></article>
+      <article class="pillar" style="background:#fff;color:var(--text)"><span class="kicker">02</span><h3 style="font-size:36px">Élevage au grand air</h3><p>Un bâtiment pour dormir et pondre, puis un parcours extérieur grillagé pour sortir chaque jour.</p></article>
+      <article class="pillar" style="background:#fff;color:var(--text)"><span class="kicker">03</span><h3 style="font-size:36px">Ferme de 5 acres</h3><p>Des œufs pondus sur la même terre que nos cultures : oliviers, dragon fruit, laitue et piments.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="section">
+  <div class="wrap">
+    <span class="kicker">Nos deux types d'œufs</span>
+    <h2 style="font-size:72px;margin:16px 0 56px">Pour votre table, ou pour la couvaison.</h2>
+    <div class="two">
+      <article class="card-box">
+        <div data-picture-slot="" style="width:100%;aspect-ratio:4 / 3;border-radius:16px;background:var(--tint);display:flex;align-items:flex-end;padding:20px;box-sizing:border-box;color:var(--green);font-weight:700">Photo des œufs de consommation</div>
+        <span class="kicker">Consommation</span>
+        <h3 style="font-size:40px">Œufs de consommation</h3>
+        <p>Frais, pondus à la ferme et vendus au plateau. Une coquille bien pleine et un jaune bien coloré, reflet d'une alimentation naturelle.</p>
+      </article>
+      <article class="card-box">
+        <div data-picture-slot="" style="width:100%;aspect-ratio:4 / 3;border-radius:16px;background:var(--tint);display:flex;align-items:flex-end;padding:20px;box-sizing:border-box;color:var(--green);font-weight:700">Photo des œufs fécondés</div>
+        <span class="kicker">Couvaison</span>
+        <h3 style="font-size:40px">Œufs fécondés</h3>
+        <p>Pour la couvaison, pour les éleveurs et les passionnés qui veulent démarrer leur propre élevage.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section" style="background:var(--tint)">
+  <div class="wrap two" style="align-items:center">
+    <div data-picture-slot="" style="width:100%;aspect-ratio:1 / 1;border-radius:24px;background:#fff;display:flex;align-items:flex-end;padding:28px;box-sizing:border-box;color:var(--green);font-weight:700">Photo des parcelles et des poules</div>
+    <div style="display:flex;flex-direction:column;gap:24px">
+      <span class="kicker">Du sol à l'assiette</span>
+      <h2 style="font-size:64px">Une vie au grand air, sur notre terre.</h2>
+      <p>Les poules circulent sur le terrain de la ferme, à côté des cultures. Une ferme pour les œufs et pour les fruits et légumes, sur la même terre.</p>
+      <div style="display:flex;gap:14px;flex-wrap:wrap"><a class="btn btn-fill" href="ferme.dc.html">Découvrir la ferme</a></div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap" style="padding-top:32px;padding-bottom:40px;border-top:1px solid var(--line);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+  <span style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800">Root To Fruit</span>
+  <span>© 2026 Root To Fruit. Tous droits réservés.</span>
+</footer>
+
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":2600}}'>
+class Component extends DCLogic {
+  renderVals() {
+    return {};
+  }
+}
+</script>
+</body>
+</html>

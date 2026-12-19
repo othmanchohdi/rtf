@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Volailles | Root To Fruit</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&amp;family=DM+Sans:wght@400..700&amp;display=swap">
+<style>
+body{margin:0;--bg:#fbfaf6;--text:#1c1c1a;--green:#3f7d4e;--tint:#eaf2e5;--line:#d6d5cc;background:var(--bg);color:var(--text);font-family:"DM Sans",system-ui,sans-serif;font-size:18px;line-height:1.6}
+h1,h2,h3{font-family:"Bricolage Grotesque",Impact,sans-serif;font-weight:800;letter-spacing:-.03em;line-height:1;text-wrap:balance;margin:0}
+p{margin:0;max-width:52ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--green);outline-offset:3px;border-radius:6px}
+.wrap{max-width:1200px;margin:0 auto;padding:0 40px;box-sizing:border-box}
+.kicker{font-weight:700;text-transform:uppercase;letter-spacing:.14em;font-size:13px;color:var(--green)}
+.btn{display:inline-block;padding:16px 28px;border-radius:999px;font-weight:700;text-decoration:none}
+.btn-fill{background:var(--green);color:#fff}
+.btn-line{border:2px solid var(--green);color:var(--green)}
+.chip{display:inline-block;padding:10px 20px;border-radius:999px;background:var(--tint);color:var(--green);font-weight:700}
+.breed{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:64px;align-items:center;padding:80px 0;border-top:1px solid var(--line)}
+@media (max-width:860px){
+  .breed,.two{grid-template-columns:1fr!important;gap:28px!important}
+  .wrap{padding:0 22px}
+  h1{font-size:60px!important}
+  h2{font-size:44px!important}
+}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div>
+
+<header class="wrap" style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:20px;padding-top:28px;padding-bottom:28px;box-sizing:border-box">
+  <a href="/" style="font-family:'Bricolage Grotesque',Impact,sans-serif;font-weight:800;font-size:28px;text-decoration:none;letter-spacing:-.03em">Root To Fruit</a>
+  <nav style="display:flex;gap:26px;flex-wrap:wrap;font-weight:600;align-items:center">
+    <a href="/produits">Produits</a>
+    <a href="/volailles" aria-current="page" style="color:var(--green)">Volailles</a>
+    <a href="/oeufs">Œufs</a>
+    <a href="/ferme">La ferme</a>
+    <a href="/#contact" class="btn btn-fill" style="padding:12px 22px">Nous contacter</a>
+  </nav>
+</header>
+
+<section class="wrap" style="padding-top:40px;padding-bottom:40px;box-sizing:border-box">
+  <span class="kicker">Nos volailles</span>
+  <h1 style="font-size:112px;margin:20px 0 28px">Trois races, élevées au grand air.</h1>
+  <p style="font-size:21px;max-width:60ch">Des poules et des coqs élevés sur la ferme, avec une alimentation qui repose d'abord sur la terre de nos 5 acres.</p>
+</section>
+
+<section class="wrap">
+  <div class="breed" style="border-top:none;padding-top:40px">
+    <div data-picture-slot="" style="width:100%;aspect-ratio:4 / 3;border-radius:24px;background:var(--tint);display:flex;align-items:flex-end;padding:28px;box-sizing:border-box;color:var(--green);font-weight:700">Photo Fayoumi</div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <span class="kicker">Race 01</span>
+      <h2 style="font-size:64px">Fayoumi</h2>
+      <p>Race rustique originaire d'Égypte, robuste et adaptée au climat chaud. Elle s'accommode bien de l'élevage au grand air.</p>
+    </div>
+  </div>
+  <div class="breed">
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <span class="kicker">Race 02</span>
+      <h2 style="font-size:64px">Australorp</h2>
+      <p>Race australienne, réputée pour sa ponte régulière et son caractère calme.</p>
+    </div>
+    <div data-picture-slot="" style="width:100%;aspect-ratio:4 / 3;border-radius:24px;background:var(--tint);display:flex;align-items:flex-end;padding:28px;box-sizing:border-box;color:var(--green);font-weight:700">Photo Australorp</div>
+  </div>
+  <div class="breed">
+    <div data-picture-slot="" style="width:100%;aspect-ratio:4 / 3;border-radius:24px;background:var(--tint);display:flex;align-items:flex-end;padding:28px;box-sizing:border-box;color:var(--green);font-weight:700">Photo Rhode Island Red</div>
+    <div style="display:flex;flex-direction:column;gap:20px">
+      <span class="kicker">Race 03</span>
+      <h2 style="font-size:64px">Rhode Island Red</h2>
+      <p>Race rustique au plumage roux, appréciée pour sa solidité et son adaptation à l'élevage en plein air.</p>
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--tint);padding:100px 0;box-sizing:border-box;margin-top:40px">
+  <div class="wrap">
+    <span class="kicker">Au choix</span>
+    <h2 style="font-size:72px;margin:16px 0 40px">Ce que nous proposons.</h2>
+    <div style="display:flex;gap:14px;flex-wrap:wrap;margin-bottom:40px">
+      <span class="chip">Coqs à manger</span>
+      <span class="chip">Poulets de 12 mois</span>
+      <span class="chip">Œufs fécondés</span>
+    </div>
+    <div style="display:flex;gap:14px;flex-wrap:wrap">
+      <a class="btn btn-fill" href="/#contact">Demander nos disponibilités</a>
+      <a class="btn btn-line" href="/oeufs">Voir nos œufs</a>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap" style="padding-top:32px;padding-bottom:40px;border-top:1px solid var(--line);font-size:15px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px">
+  <span style="font-family:'Bricolage Grotesque',sans-serif;font-weight:800">Root To Fruit</span>
+  <span>© 2026 Root To Fruit. Tous droits réservés.</span>
+</footer>
+
+</div>
+</body>
+</html>
